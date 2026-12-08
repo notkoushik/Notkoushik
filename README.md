@@ -1,9 +1,6 @@
-<!-- ═══════════════════════════════════════════════════════ -->
-<!--                    HEADER BANNER                        -->
-<!-- ═══════════════════════════════════════════════════════ -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16a34a,100:0ea5e9&height=210&section=header&text=Koushik%20Botcha&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Flutter%20Developer%20%7C%20Hyderabad%2C%20India%20%F0%9F%87%AE%F0%9F%87%B3&descAlignY=57&descColor=d1fae5&animation=fadeIn" width="100%" />
-</div>
+<p align="center">
+  <img src="./assets/december-ridge.svg" width="100%" alt="Koushik Botcha, Full-Stack Flutter Developer in Hyderabad, India. A winter sunrise lifts his name above a snowy ridge." />
+</p>
 
 <!-- Typing SVG -->
 <p align="center">
